@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:netherite_block" },
+    { "item": "minecraft:netherite_block" },
+    { "item": "minecraft:netherite_block" },
+    { "item": "minecraft:netherite_block" },
+    { "item": "minecraft:netherite_block" },
+    { "item": "minecraft:netherite_block" },
+    { "item": "minecraft:netherite_block" },
+    { "item": "minecraft:netherite_block" },
+    { "item": "se_unlock:rainbow" }
+  ],
+  "result": {
+    "item": "se_unlock:alloy_rainbow",
+    "count": 1
+  }
+}

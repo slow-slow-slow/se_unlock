@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "slashblade:proudsoul"
+    },
+    {
+      "item": "slashblade:proudsoul"
+    },
+    {
+      "item": "slashblade:proudsoul"
+    },
+    {
+      "item": "slashblade:proudsoul"
+    },
+    {
+      "item": "minecraft:cherry_planks"
+    }
+  ],
+  "result": {
+    "item": "se_unlock:dim_palette",
+    "count": 1
+  }
+}

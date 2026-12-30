@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:book" },
+    { "item": "slashblade:proudsoul" }
+  ],
+  "result": {
+    "item": "se_unlock:se_manual",
+    "count": 1
+  }
+}

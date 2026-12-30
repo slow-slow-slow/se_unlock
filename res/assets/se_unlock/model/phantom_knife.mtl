@@ -1,0 +1,6 @@
+newmtl mat1
+Ka 0.60000 0.60000 0.60000
+Kd 0.90000 0.90000 0.90000
+Ks 0.00000 0.00000 0.00000
+Ns 5.00000
+map_Kd se_unlock:model/phantom_knife.png

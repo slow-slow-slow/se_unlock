@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "seu.seunlock.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "SpecialEffectMixin",
+    "SwingMixin",
+    "SummonedSwordMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

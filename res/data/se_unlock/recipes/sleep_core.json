@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "se_unlock:alloy_rainbow" },
+    { "item": "minecraft:nether_star" },
+    { "item": "minecraft:nether_star" },
+    { "item": "minecraft:nether_star" },
+    { "item": "minecraft:nether_star" }
+  ],
+  "result": {
+    "item": "se_unlock:sleep_core",
+    "count": 1
+  }
+}
